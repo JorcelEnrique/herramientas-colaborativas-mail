@@ -21,3 +21,9 @@ jobs:
 
       - name: Ejecutar Módulo 1 (Envío SMTP)
         run: python enviar_correo.py
+
+      - name: Ejecutar Módulo 2 (Lectura IMAP)
+        run: python leer_bandeja.py
+
+      - name: Ejecutar Módulo 3 (Auditoría DNS)
+        run: python auditar_dominio.py

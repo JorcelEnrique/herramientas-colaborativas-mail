@@ -1,0 +1,15 @@
+# Archivos de entorno y credenciales
+.env
+*.env
+credenciales.json
+token.json
+
+# Entornos virtuales y caché de Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
